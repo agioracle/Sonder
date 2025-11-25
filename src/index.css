@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sonder-bg-start: #0B1026;
+  --color-sonder-bg-end: #050814;
+  --color-sonder-text: #E0E0E0;
+
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Lato", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-sonder-bg-end text-sonder-text font-sans overflow-hidden;
+    background: radial-gradient(circle at 50% 30%, #1a2342 0%, #0B1026 40%, #050814 100%);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.glass-panel {
+  @apply bg-[#0B1026]/50 backdrop-blur-xl border border-white/5 shadow-2xl ring-1 ring-white/5;
+}
+
+.ghost-button {
+  @apply px-10 py-4 border border-white/10 rounded-full text-xs tracking-[0.25em] hover:bg-white/5 hover:border-white/30 transition-all duration-700 ease-out uppercase text-sonder-text/80 hover:text-white;
+}
